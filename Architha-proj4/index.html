@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Movie Explorer - Discover trending movies, search for your favorites, and manage your watchlist.">
+  <title>Movie Explorer | Home</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-film"></i> Movie Explorer
+      </a>
+      
+      <!-- Mobile menu button -->
+      <button class="mobile-menu-btn" aria-label="Toggle menu" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="movies.html" class="nav-link">Movies</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Unlimited movies, TV shows, and more.</h1>
+        <p>Watch anywhere. Cancel anytime. Ready to watch? Explore now.</p>
+        <a href="movies.html" class="btn-primary">Explore Movies</a>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories container section">
+      <h2>Movie Categories</h2>
+      <div class="category-grid">
+        <div class="category-card"><h3>Action</h3></div>
+        <div class="category-card"><h3>Comedy</h3></div>
+        <div class="category-card"><h3>Drama</h3></div>
+        <div class="category-card"><h3>Horror</h3></div>
+        <div class="category-card"><h3>Sci-Fi</h3></div>
+        <div class="category-card"><h3>Animation</h3></div>
+      </div>
+    </section>
+    
+    <!-- Trending Movies Section (Will be populated by JS) -->
+    <section class="trending container section">
+      <h2>Trending Movies</h2>
+      <div class="movie-slider-container">
+        <!-- Slider logic will be added here via JS -->
+        <div class="movie-grid" id="trendingMovies">
+          <!-- Placeholder cards -->
+          <div class="movie-card skeleton"></div>
+          <div class="movie-card skeleton"></div>
+          <div class="movie-card skeleton"></div>
+          <div class="movie-card skeleton"></div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Animated Counters Section -->
+    <section class="stats section">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <i class="fas fa-film"></i>
+          <h3 class="counter" data-target="10000">0</h3>
+          <p>Movies</p>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-list-alt"></i>
+          <h3 class="counter" data-target="25">0</h3>
+          <p>Genres</p>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-users"></i>
+          <h3 class="counter" data-target="50000">0</h3>
+          <p>Users</p>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-star"></i>
+          <h3 class="counter" data-target="200000">0</h3>
+          <p>Reviews</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <h3>Movie Explorer</h3>
+        <p>Your ultimate destination for discovering and tracking movies.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="movies.html">Movies</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Movie Explorer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JS Modules -->
+  <script src="assets/js/ui.js" type="module"></script>
+  <script src="assets/js/utils.js" type="module"></script>
+</body>
+</html>
